@@ -1,35 +1,47 @@
+# 👋 Hi, I'm Fourier
 
-<!--# 👋 Salut, moi c'est Fourier
+💻 Web & Mobile Developer | 📊 IT Project Manager | 🧠 Information Systems Junior  
 
-## 💼 À propos de moi
-💻 Développeur Web & Mobile  
-📊 Chef de Projet IT  
-🧠 Intéressé par les Systèmes d'Information  
+---
 
-## 🚀 Compétences
-- Python (automatisation, scripts)
-- API REST
-- Gestion de projet (Agile)
-- Réseaux & SI
+## 🚀 About Me
+- 🔭 I build automation scripts and backend systems  
+- 📊 I manage IT projects using Agile methods  
+- 🌍 I work remotely and love solving real-world problems  
+- ⚡ Focus: Python, APIs, Automation, Systems  
 
-## 📂 Projets principaux
-- 🔗 Bot d'automatisation avec proxy
-- 🔗 API backend
-- 🔗 Site web
-- 🔗 Application Mobile
+---
 
-## 📫 Me contacter
-- Email : fouriertohon@gmail.com
-**CalderaFourier-code/CalderaFourier-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+- 🤖 **Proxy Automation Bot** → Python bot with proxy & user-agent rotation  
+- 🌐 **Backend API** → REST API for web/mobile apps  
+- 💻 **Website** → Modern responsive web projects  
+- 📱 **Mobile App** → Cross-platform mobile applications  
+
+---
+
+## 📊 GitHub Stats
+![Fourier's GitHub stats](https://github-readme-stats.vercel.app/api?username=CalderaFourier-code&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 Most Used Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CalderaFourier-code&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Contact Me
+- 📧 fouriertohon@gmail.com  
+
+---
+
+## ⚡ Fun Fact
+I combine development + project management + systems thinking to build efficient solutions 🚀
