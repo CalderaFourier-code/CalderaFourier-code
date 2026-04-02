@@ -1,6 +1,25 @@
-## Hi there 👋
 
-<!--
+<!--# 👋 Salut, moi c'est Fourier
+
+## 💼 À propos de moi
+💻 Développeur Web & Mobile  
+📊 Chef de Projet IT  
+🧠 Intéressé par les Systèmes d'Information  
+
+## 🚀 Compétences
+- Python (automatisation, scripts)
+- API REST
+- Gestion de projet (Agile)
+- Réseaux & SI
+
+## 📂 Projets principaux
+- 🔗 Bot d'automatisation avec proxy
+- 🔗 API backend
+- 🔗 Site web
+- 🔗 Application Mobile
+
+## 📫 Me contacter
+- Email : fouriertohon@gmail.com
 **CalderaFourier-code/CalderaFourier-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
